@@ -1,4 +1,4 @@
--- Charcoal and brass tokens from the Winter Home Survivor Market.
+-- Charcoal and brass interface theme.
 -- Controls use actual game font metrics; only the functional body scrolls.
 require "ISUI/ISPanel"
 require "ISUI/ISButton"

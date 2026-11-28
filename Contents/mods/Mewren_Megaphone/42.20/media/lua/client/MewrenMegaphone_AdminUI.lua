@@ -1,4 +1,4 @@
--- Winter Home megaphone control center: fixed-size controls and flexible body.
+-- Megaphone control center: fixed-size controls and flexible body.
 if isServer() and not isClient() then return end
 require "MewrenMegaphone_Shared"
 require "MewrenMegaphone_Theme"

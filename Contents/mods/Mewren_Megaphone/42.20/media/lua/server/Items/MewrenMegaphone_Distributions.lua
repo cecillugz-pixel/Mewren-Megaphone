@@ -1,0 +1,4 @@
+-- Mewren server customization: hard-disable natural loot spawning for MegaphoneCard.
+-- Intentionally no insertion into ProceduralDistributions.
+-- The item definition, inventory use, admin broadcasts and scheduled broadcasts remain intact.
+-- Distribution of the card must be handled explicitly by an admin or another mod.

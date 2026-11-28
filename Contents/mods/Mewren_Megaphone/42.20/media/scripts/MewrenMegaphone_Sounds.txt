@@ -1,0 +1,15 @@
+module Base
+{
+    sound MewrenMegaphone_Notification
+    {
+        category = UI,
+        master = Primary,
+        is3D = false,
+        loop = false,
+        clip
+        {
+            file = media/sound/MewrenMegaphone_Notification.wav,
+            volume = 1.0,
+        }
+    }
+}

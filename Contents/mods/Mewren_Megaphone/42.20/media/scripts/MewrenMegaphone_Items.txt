@@ -1,0 +1,14 @@
+module MewrenMegaphone
+{
+    item MegaphoneCard
+    {
+        DisplayCategory = Literature,
+        ItemType = base:normal,
+        Weight = 0.01,
+        Icon = MewrenMegaphoneCard,
+        StaticModel = CreditCard,
+        WorldStaticModel = CreditCard,
+        Tags = base:fitswallet,
+    }
+}
+

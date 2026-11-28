@@ -1,0 +1,9 @@
+{
+    "Sandbox_MewrenMegaphone": "小喇叭公告",
+    "Sandbox_MewrenMegaphone_MaxCharacters": "最大喇叭发言字数",
+    "Sandbox_MewrenMegaphone_MaxCharacters_tooltip": "每条全体横幅消息允许的最大 Unicode 字符数。范围 1–500，中文每个汉字计为一个字；服务器会在扣除喇叭卡前重新校验。",
+    "Sandbox_MewrenMegaphone_PlayerSeconds": "玩家广播最短显示秒数",
+    "Sandbox_MewrenMegaphone_PlayerSeconds_tooltip": "玩家广播至少显示 6–60 秒；长消息会延长至滚动完毕。",
+    "Sandbox_MewrenMegaphone_SystemSeconds": "系统广播最短显示秒数",
+    "Sandbox_MewrenMegaphone_SystemSeconds_tooltip": "系统和定时广播至少显示 6–60 秒；长消息会延长至滚动完毕。"
+}

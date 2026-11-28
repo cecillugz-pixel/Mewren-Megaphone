@@ -1,0 +1,9 @@
+{
+    "Sandbox_MewrenMegaphone": "Megaphone Announcements",
+    "Sandbox_MewrenMegaphone_MaxCharacters": "Maximum announcement characters",
+    "Sandbox_MewrenMegaphone_MaxCharacters_tooltip": "Maximum Unicode characters in one global banner message (1–500). The server validates this again before consuming a Megaphone Card.",
+    "Sandbox_MewrenMegaphone_PlayerSeconds": "Player banner minimum seconds",
+    "Sandbox_MewrenMegaphone_PlayerSeconds_tooltip": "Minimum display duration 6–60s; long messages remain until fully scrolled.",
+    "Sandbox_MewrenMegaphone_SystemSeconds": "System banner minimum seconds",
+    "Sandbox_MewrenMegaphone_SystemSeconds_tooltip": "Minimum display duration for system and scheduled messages, 6–60s."
+}

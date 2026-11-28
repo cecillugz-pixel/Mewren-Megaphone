@@ -126,11 +126,9 @@ end
 
 -- Server integrations can send native translation templates and item lookup IDs.
 -- Nested {key, params} templates and {item = fullType} tokens resolve on clients.
-function MewrenMegaphoneServer.BroadcastLocalizedSystem(key, params, options)
+function MewrenMegaphoneServer.BroadcastLocalizedSystem(key, params)
     if type(key) ~= "string" or key == "" or type(params) ~= "table" then return false end
-    -- Legacy callers keep urgent delivery; ordinary localized notices opt out explicitly.
-    local urgent = type(options) ~= "table" or options.urgent ~= false
-    announce("", "", true, { key = key, params = params }, urgent)
+    announce("", "", true, { key = key, params = params }, true)
     return true
 end
 
